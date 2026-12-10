@@ -1,5 +1,7 @@
 # EXP-3-Adder-sub
 ## Design and Verification of Half Adder and Half Subtractor
+## NAME: S.YOGAVARSHINI
+## REF NO: 26017818
 ### Aim
 To design and verify basic one-bit arithmetic circuits using Verilog HDL.
 ### Theory / Synopsis
